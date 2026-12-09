@@ -1,6 +1,12 @@
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+[Unreleased]
+
+- Added: A Cloudflare challenge from the license server is reported with its Ray ID.
+- Added: An HTTP 403 from the license server that is not a Cloudflare challenge is reported with its Ray ID.
+- Changed: License requests send a PublishPress user agent, Accept, Referer, and Origin, as Hub does. The WordPress user agent is what Cloudflare challenges.
+
 [3.0.6] 13 May, 2026
 
 - Fixed: Changelog file is now excluded from export using export-ignore.
