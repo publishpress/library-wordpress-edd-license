@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "8599456183431f143b396cfcf16d0b6b",
+    "content-hash": "749a325cda138d187998ed4da184128f",
     "packages": [
         {
             "name": "alledia/edd-sl-plugin-updater",

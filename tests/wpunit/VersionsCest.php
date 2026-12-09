@@ -21,7 +21,7 @@ class VersionsCest
         $I->assertEquals([
             '2.0.0.1' => 'PublishPress\WordpressEddLicense\initialize2Dot0Dot0Dot1',
             '2.0.0.2' => 'PublishPress\WordpressEddLicense\initialize2Dot0Dot0Dot2',
-            '3.0.6' => 'PublishPress\WordpressEddLicense\initialize3Dot0Dot6',
+            '3.0.7' => 'PublishPress\WordpressEddLicense\initialize3Dot0Dot7',
         ], $registeredVersions);
     }
 
@@ -31,7 +31,7 @@ class VersionsCest
 
         $latestVersion = $versions->latestVersion();
 
-        $I->assertEquals('3.0.6', $latestVersion);
+        $I->assertEquals('3.0.7', $latestVersion);
     }
 
     public function testLatestVersionCallbackIsTheLastOne(WpunitTester $I)
@@ -40,7 +40,7 @@ class VersionsCest
 
         $latestVersionCallback = $versions->latestVersionCallback();
 
-        $I->assertEquals('PublishPress\WordpressEddLicense\initialize3Dot0Dot6', $latestVersionCallback);
+        $I->assertEquals('PublishPress\WordpressEddLicense\initialize3Dot0Dot7', $latestVersionCallback);
     }
 
     public function testInitializeLatestVersion(WpunitTester $I)
@@ -51,7 +51,7 @@ class VersionsCest
 
         $I->assertTrue(class_exists('PublishPress\WordPressEDDLicense\License'));
 
-        $didAction = (bool)did_action('publishpress_wordpress_edd_license_3Dot0Dot6_initialized');
+        $didAction = (bool)did_action('publishpress_wordpress_edd_license_3Dot0Dot7_initialized');
         $I->assertTrue($didAction);
     }
 }

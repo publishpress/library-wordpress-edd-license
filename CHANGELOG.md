@@ -3,6 +3,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 [Unreleased]
 
+[3.0.7] 8 Dec, 2026
+
 - Added: A Cloudflare challenge from the license server is reported with its Ray ID.
 - Added: An HTTP 403 from the license server that is not a Cloudflare challenge is reported with its Ray ID.
 - Changed: License requests send a PublishPress user agent, Accept, Referer, and Origin, as Hub does. The WordPress user agent is what Cloudflare challenges.
